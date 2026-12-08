@@ -11,6 +11,7 @@ The site is published with GitHub Pages from the `main` branch.
 - `communications.html` — communications activity preparation guide
 - `publications.html` — newsletter and annual yearbook archive guide
 - `meetings.html` — club meetings, executive roles and agenda guide
+- `volunteers.html` — volunteer onboarding and support guide
 - `member-checklist.html` — printable member year checklist
 - `resource-inventory.csv` — resource and source-link inventory
 - `.github/workflows/pages.yml` — GitHub Pages deployment workflow
