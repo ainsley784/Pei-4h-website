@@ -15,6 +15,7 @@ The site is published with GitHub Pages from the `main` branch.
 - `trust-grants.html` — PEI 4-H Trust and grant application guide
 - `governance.html` — governance structure and official policy-document guide
 - `opportunities.html` — awards, scholarships, travel and exhibition guide
+- `safety.html` — youth safety, code of conduct and reporting-resource guide
 - `member-checklist.html` — printable member year checklist
 - `resource-inventory.csv` — resource and source-link inventory
 - `.github/workflows/pages.yml` — GitHub Pages deployment workflow
