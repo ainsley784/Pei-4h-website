@@ -1,1 +1,18 @@
-The requested file reference is not currently visible. Use files.search or files.list to rediscover the file, then retry with a returned ref_id or file_id.
+# 4-H PEI Information & Resources
+
+An independent, searchable directory for 4-H PEI members, families, volunteers and supporters.
+
+## Website
+The site is published with GitHub Pages from the `main` branch.
+
+## Files
+- `index.html` — searchable resource directory
+- `resource-inventory.csv` — resource and source-link inventory
+- `.github/workflows/pages.yml` — GitHub Pages deployment workflow
+
+## Important
+This is an independent directory/prototype, not the official 4-H PEI website and not yet a complete independent copy. Some original documents, forms, photographs, newsletters and project attachments remain linked at their official sources. Reuse of 4-H PEI written materials, logos and images requires permission where applicable. Please verify current details with 4-H PEI.
+
+Official sites:
+- https://www.pei4h.ca/
+- https://www.pei4hprojects.ca/
