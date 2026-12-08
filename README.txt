@@ -12,6 +12,8 @@ The site is published with GitHub Pages from the `main` branch.
 - `publications.html` — newsletter and annual yearbook archive guide
 - `meetings.html` — club meetings, executive roles and agenda guide
 - `volunteers.html` — volunteer onboarding and support guide
+- `trust-grants.html` — PEI 4-H Trust and grant application guide
+- `governance.html` — governance structure and official policy-document guide
 - `member-checklist.html` — printable member year checklist
 - `resource-inventory.csv` — resource and source-link inventory
 - `.github/workflows/pages.yml` — GitHub Pages deployment workflow
