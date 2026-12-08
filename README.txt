@@ -8,6 +8,8 @@ The site is published with GitHub Pages from the `main` branch.
 ## Files
 - `index.html` — searchable resource directory
 - `projects.html` — independently written project and Achievement Day guide
+- `communications.html` — communications activity preparation guide
+- `publications.html` — newsletter and annual yearbook archive guide
 - `member-checklist.html` — printable member year checklist
 - `resource-inventory.csv` — resource and source-link inventory
 - `.github/workflows/pages.yml` — GitHub Pages deployment workflow
