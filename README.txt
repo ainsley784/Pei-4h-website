@@ -16,6 +16,7 @@ The site is published with GitHub Pages from the `main` branch.
 - `governance.html` — governance structure and official policy-document guide
 - `opportunities.html` — awards, scholarships, travel and exhibition guide
 - `safety.html` — youth safety, code of conduct and reporting-resource guide
+- `families.html` — new member and family getting-started guide
 - `member-checklist.html` — printable member year checklist
 - `resource-inventory.csv` — resource and source-link inventory
 - `.github/workflows/pages.yml` — GitHub Pages deployment workflow
