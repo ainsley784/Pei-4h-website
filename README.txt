@@ -17,6 +17,7 @@ The site is published with GitHub Pages from the `main` branch.
 - `opportunities.html` — awards, scholarships, travel and exhibition guide
 - `safety.html` — youth safety, code of conduct and reporting-resource guide
 - `families.html` — new member and family getting-started guide
+- `history.html` — PEI 4-H history and program overview
 - `member-checklist.html` — printable member year checklist
 - `resource-inventory.csv` — resource and source-link inventory
 - `.github/workflows/pages.yml` — GitHub Pages deployment workflow
