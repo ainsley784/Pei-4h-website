@@ -1,0 +1,55 @@
+<PARSED TEXT FOR SHEET: 1 / 1 TABS
+TAB NAME: resource-inventory.csv>
+index,Resource,Category,Verified source URL,Audit finding,Local transfer status,Notes
+0,Family Guide,Member/family guide,https://www.pei4h.ca/regional-info,Source page verified; individual file URL not yet extracted,Not copied,Check publication year and reuse permission
+1,Member handbook / What is 4-H?,Member guide,https://www.pei4h.ca/_files/ugd/7eb437_24756180e78c46e68a42d1b2e87060c9.pdf,Exact PDF URL indexed; dated content may be historical,Not copied (download attempt unavailable),Verify latest version before reuse
+2,Communications Guide,Communications,https://www.pei4h.ca/communications-project,Source page verified,Not copied,"Includes guide, coordinator resource and judging materials"
+3,Communications Judge Guide,Communications,https://www.pei4h.ca/communications-project,Source page verified,Not copied,Exact file URL and version to extract
+4,Public Speaking score sheet,Communications,https://www.pei4h.ca/communications-project,Source page verified,Not copied,
+5,Demonstration score sheet,Communications,https://www.pei4h.ca/communications-project,Source page verified,Not copied,
+6,Illustrated Talk score sheet,Communications,https://www.pei4h.ca/communications-project,Source page verified,Not copied,
+7,Chairperson score sheet,Communications,https://www.pei4h.ca/communications-project,Source page verified,Not copied,
+8,Newsletter archive,Newsletter,https://www.pei4h.ca/news-archives,Archive page verified; digital editions listed back to 2016,Not copied,Catalog each issue by month/year
+9,Club executive record books,Club administration,https://www.pei4h.ca/meetings-executive,Source page verified,Not copied,"President/VP, Secretary, Reporter resources"
+10,Scholarship applications,Scholarships,https://www.pei4h.ca/regional-info,Directory page verified,Not copied,Do not reuse historical application deadlines
+11,Constitution and bylaws,Governance,https://www.pei4h.ca/4-h-peigovernance,Source page verified,Not copied,Confirm current version
+12,Policies and Code of Conduct,Governance/safety,https://www.pei4h.ca/4-h-peigovernance,Source page verified,Not copied,Confirm current version and permission
+13,Strategic Plan 2025–2030,Governance,https://www.pei4h.ca/4-h-peigovernance,Source page verified,Not copied,
+14,Trust grant application,Trust,https://www.pei4h.ca/trust-grants,Source page verified,Not copied,Deadlines shown: Nov 30 and Apr 30; verify each cycle
+15,Trust grant criteria,Trust,https://www.pei4h.ca/trust-grants,Source page verified,Not copied,
+16,Trust project/activity evaluation,Trust,https://www.pei4h.ca/trust-grants,Source page verified,Not copied,Submission required within 30 days per source page
+17,Volunteer reference form (online),Volunteer screening,https://www.pei4h.ca/newvolunteers-pei4-h,Source page verified,Not copied,Online form link needs exact URL capture
+18,Volunteer reference form (PDF),Volunteer screening,https://www.pei4h.ca/newvolunteers-pei4-h,Source page verified,Not copied,PDF link needs exact URL capture
+19,Commit to Kids training access,Volunteer screening,https://www.pei4h.ca/newvolunteers-pei4-h,Source page verified,Not copied,Access via 4-H office per source page
+20,Intro to 4-H project series,Project PIP/resources,https://www.pei4hprojects.ca/copy-of-introduction-to-4-h-projects,Project page verified,Not copied,Cloverbuds and Exploring 4-H resources
+21,Equine project PIP and sheets,Project PIP/resources,https://www.pei4hprojects.ca/equineproject,Project page verified,Not copied,Individual downloads not extracted
+22,Rabbit project PIP and sheets,Project PIP/resources,https://www.pei4hprojects.ca/rabbitproject,Project page verified,Not copied,Individual downloads not extracted
+23,Leadership project resources,Project PIP/resources,https://www.pei4hprojects.ca/leadership4hprojects,Project page verified,Not copied,Includes CAP application and member/leader guides
+24,Provincial project registration/PIPs,Project registration,https://www.pei4hprojects.ca/provincial4hprojects,2026 page verified,Not copied,"Dates, fees and available spaces change"
+25,Exploring 4-H Leader Resource PDF,Project PIP/resources,https://www.pei4hprojects.ca/_files/ugd/7eb437_b6b1e1c07f514ed4bcf59826490def50.pdf,Exact PDF URL indexed; revised 2019,Not copied (download attempt unavailable),Historical document; verify against current PIP
+26,Annual awards and nomination forms,Awards,https://www.pei4h.ca/annual-4h-awards,"Source page verified; includes 2026 dates and Feb 27, 2027 presentation",Not copied,Dates are time-sensitive; verify current cycle
+27,PEI 4-H Trust overview,Trust,https://www.pei4h.ca/4-h-trust,Source page verified; contains historical trustee biographies,Not copied,Trust establishment year conflicts with History page (1988 vs 1987); verify before reproducing
+28,Heart Club and donor information,Trust/supporters,https://www.pei4h.ca/trust-heart-club,Source page verified,Not copied,Donor lists and giving details can change
+29,Trust grant criteria and application,Trust,https://www.pei4h.ca/trust-grants,Source page verified,Not copied,Fall and Spring application cycles
+30,Trust project/activity evaluation form,Trust,https://www.pei4h.ca/_files/ugd/7eb437_835819be1c464fa5a055e8dbda29a0ce.pdf,Exact PDF URL indexed,Not copied (download attempt unavailable),Source page says evaluation is due two weeks after completion; another page says 30 days—confirm current requirement
+31,Year in Review yearbooks,Annual publications,https://www.pei4h.ca/year-in-review,Dedicated yearbook page verified; individual publication files not extracted,Not copied,"Annual yearbooks include enrolments, awards, regional highlights, committees, alumni and events."
+32,Fairs & Exhibitions schedules and results,Events / exhibitions,https://www.pei4h.ca/fairs-exhibitions,Dedicated page verified; 2026 schedules/results are historical as of Dec 2026,Not copied,"Includes class results, champions, livestock entry forms and non-livestock guidance; check next season dates."
+33,Livestock entry forms and animal ID forms,Exhibition forms,https://www.pei4h.ca/fairs-exhibitions,"Page lists forms for Beef, Dairy, Canine, Equine, Sheep, Goat, Rabbit, Cavy and Poultry",Not copied,"Exact individual file URLs, current-year forms and permission remain to be verified."
+34,Home Economics & Life Skills class lists,Exhibition resources,https://www.pei4h.ca/fairs-exhibitions,Source page verified; linked class lists not extracted,Not copied,Includes class lists and guidelines; confirm current exhibition book.
+35,"Events, dates and deadlines calendar",Calendar / deadlines,https://www.pei4h.ca/datestoremember,Page currently displays 2024/2025; treat as historical,Not copied,Do not present as a current calendar; confirm replacement/current schedule with office.
+36,Clubs and districts organizational information,Program structure,https://www.pei4h.ca/4-h-clubs-and-districts,"Dedicated page verified; states 17 clubs, while homepage states 16",Not copied,Club count discrepancy flagged for confirmation.
+37,New member / family information and inquiry,Member onboarding,https://www.pei4h.ca/newto4-h,Dedicated page verified,Not copied,"Includes joining guidance, projects, completion requirements and Achievement Day."
+38,Returning member information,Member registration,https://www.pei4h.ca/4-hpei-members,Dedicated page verified; 2026–2027 registration instructions visible,Not copied,Returning members directed to Club Coordinator or office for current form.
+39,Livestock project category index,Project catalogue,https://www.pei4hprojects.ca/animal4hprojects,Dedicated category page verified; lists 11 animal project types,Not copied,"Each project page, PIP, record sheet and additional resource needs individual capture."
+40,Provincial project opportunities and PIPs,Provincial projects,https://www.pei4hprojects.ca/provincial4hprojects,2026 page verified; includes project list and completion process,Not copied,Line-up lists completed projects and PIP links; check current availability.
+41,Member portfolio and reflection pages,Member project documentation,https://www.pei4hprojects.ca/,Homepage identifies required documents; portfolio link labelled 2024–2025,Not copied,Verify latest portfolio version before using; personal-use/authorized-consent terms apply.
+42,Equine project PIP and supporting resources,Individual project,https://www.pei4hprojects.ca/equineproject,"Dedicated project page verified; PIP, record sheets, activity sheets, creed and resources listed",Not copied,Individual file URLs and current versions not extracted.
+43,Rabbit project PIP and supporting resources,Individual project,https://www.pei4hprojects.ca/rabbitproject,"Dedicated project page verified; PIP, activity sheets, creed and resources listed",Not copied,Individual file URLs and current versions not extracted.
+44,Small Engines I & II project PIP and leader resource,Individual project,https://www.pei4hprojects.ca/smallengines4hproject,Dedicated project page verified; PIP and documentation listed; leader resource dated 2020,Not copied,Confirm current version; individual file URLs not extracted.
+45,Official homepage and registration status,Program / registration,https://www.pei4h.ca/,Homepage currently displays 2026–2027 registration closed; live details can change,Source linked; not copied,Check this page before acting on dates or registration.
+46,Family Guide 2025 PDF,Member / family guide,https://drive.google.com/file/d/1qHFrLWfauZ1M4YEdkrfHfUKnq8j27jSZ/view?usp=sharing,Exact official Google Drive file URL verified from the regional information directory,Source linked; not copied,Copyright and authorized reuse terms apply.
+47,Annual Awards 2026–2027,Awards,https://www.pei4h.ca/annual-4h-awards,"2026 nomination dates and February 27, 2027 presentation details visible",Source linked; not copied,"Nominations shown closed November 15, 2026; interview date tentative."
+48,Scholarships 2026–2027,Scholarships,https://www.pei4h.ca/copy-of-travel-awards-scholarships,"Nine scholarships for 2027; deadline shown November 15, 2026",Source linked; not copied,Check current eligibility and application status with office.
+49,Travel opportunities,Travel,https://www.pei4h.ca/travelopportunities,Page lists 2026 opportunities and May 2027 Citizenship Congress,Source linked; not copied,Past 2026 dates marked historical in directory.
+50,Project catalogue terms of use,Copyright / permissions,https://www.pei4hprojects.ca/,Project site states all written resources are owned by 4-H PEI and authorized consent is required,Source linked; not copied,"Obtain written permission before republishing PDFs, text or imagery."
+51,Regional information master navigation,Navigation,https://www.pei4h.ca/regional-info,"Official directory exposes links to About, Members, Volunteers, Projects, Events, Trust and Connect pages",Source linked; not copied,Use as the page-level source index.
